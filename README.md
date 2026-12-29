@@ -6,3 +6,7 @@ Please see the [metadocs.md](/metadocs.md) file for information on the notation 
 ## Available challenges
 
 - <b>Cone Drill (West Coast):</b> this is the foundational, new to robot programming challenge. Students learn how to program a differential drive robot, beginning with operating a single motor set on the drivetrain and progressing to writing an autonomous routine.
+
+## Practicals
+
+[practicals/](practicals/) holds the practical tests for the Journeyman programming skills on the [skill tree](https://skills.raptacon.com). Each one has its own checks, run with `python -m robotpy test`.

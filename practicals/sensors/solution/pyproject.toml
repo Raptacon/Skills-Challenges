@@ -1,0 +1,14 @@
+#
+# RobotPy project settings: `python -m robotpy sync` installs these.
+#
+
+[tool.robotpy]
+
+robotpy_version = "2026.2.2"
+
+robotpy_extras = [
+    "commands2",
+    "sim",
+]
+
+requires = []
