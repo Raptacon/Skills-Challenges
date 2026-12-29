@@ -8,7 +8,7 @@ Labbot has a roboRIO. Systemcore is FRC's new robot controller; when labbot move
 
 ## Wiring
 
-Programming and electronics wire up a practical's hardware together: electronics knows the wiring and power, and programming knows what the code expects. Wire it to the table below, so the code and the board agree. Setting device IDs (CAN IDs in Phoenix Tuner X or REV Hardware Client) is part of the practical: the student does it with a mentor.
+Programming and electronics wire up a practical's hardware together: electronics knows the wiring and power, and programming knows what the code expects. Wire it to the table below, so the code and the board agree. Setting device IDs (CAN IDs in Phoenix Tuner X or REV Hardware Client) is part of the practical: the student does it with a mentor and labels each device with its ID and firmware version on the label maker. On a competition robot the IDs live in the CAD; for labbot, this table is the source.
 
 | Practical | Where | Hardware | Wiring (matches `constants.py`) |
 |---|---|---|---|

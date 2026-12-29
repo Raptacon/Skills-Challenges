@@ -19,14 +19,16 @@ The code is in [subsystems/motors.py](challenge/subsystems/motors.py). The CAN I
 
 Every device on the CAN bus needs its own ID, so the code can talk to each one. A new TalonFX ships as ID 0, so two new motors would both answer as 0.
 
+On a competition robot, the IDs are part of the robot's CAD. Programming picks them, design puts them on the model, and the code's constants match the model. For labbot, the IDs are in the [LABBOT.md](../LABBOT.md) table.
+
 With a mentor, plug a laptop into labbot's roboRIO and open [Phoenix Tuner X](https://v6.docs.ctr-electronics.com/en/stable/docs/tuner/index.html):
 
 1. Find the two TalonFX motors in the device list. Use **Blink** to tell which is which.
 2. Set the leader's ID to `constants.LEADER_CAN_ID` (10) and the follower's to `constants.FOLLOWER_CAN_ID` (11).
 3. Update the firmware if Tuner X says it's out of date.
-4. Write the IDs on tape on each motor.
+4. Print a label for each motor on the label maker, with its CAN ID and firmware version, and stick it where it can be read on the board.
 
-If labbot's motors already have other IDs that something else uses, pick free ones and change `constants.py` and [LABBOT.md](../LABBOT.md) to match.
+If labbot's motors already have other IDs that something else uses, pick free ones and change `constants.py` and [LABBOT.md](../LABBOT.md) to match. On a robot, change the CAD too.
 
 You can do M.1 to M.7 in the simulator before or after this step.
 

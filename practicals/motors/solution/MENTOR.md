@@ -4,7 +4,7 @@ Sign `prog-motors` off when the student's `python -m robotpy test` passes, they 
 
 ## On labbot
 
-- The student set the CAN IDs in Phoenix Tuner X (M.0), and both motors show up with those IDs and the tape matches.
+- The student set the CAN IDs in Phoenix Tuner X (M.0), and both motors show up with those IDs. Each motor's label shows its ID and firmware version, matching Tuner X.
 - A and B move the leader 5 turns and back, and it stops there without bouncing.
 - The follower turns the opposite way to the leader. If it fights the leader instead, the alignment is wrong. Stop the robot first!
 - Disabled, the motor is hard to turn by hand in brake and turns freely in coast.
@@ -13,6 +13,8 @@ Sign `prog-motors` off when the student's `python -m robotpy test` passes, they 
 
 0. **Why does every CAN device need its own ID, and what happens with two at the same one?**
    The roboRIO addresses each device by ID. Two TalonFX motors on the same ID both answer to the same commands and their status messages collide, so the code can't tell them apart and Tuner X shows conflicts.
+
+   Follow-up: **where does a robot's list of IDs live?** In the CAD, where programming supplies the IDs and design puts them on the model. The code's constants and the labels on the motors match it.
 
 1. **Why a current limit? What happens without one?**
    A stalled or jammed motor draws far more current than it needs. That heats the motor, trips breakers and browns out the robot. The limit caps the torque. In the tests, a stalled motor at half output only reached a fraction of it, because the limit held it back.
