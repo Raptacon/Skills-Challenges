@@ -9,6 +9,7 @@ Each Journeyman programming skill on the [skill tree](https://skills.raptacon.co
 | Practical | Skill |
 |---|---|
 | [Sensors](sensors/) | Sensor programming |
+| [Motors](motors/) | Motor programming |
 
 [LABBOT.md](LABBOT.md) lists what each practical needs on labbot.
 
