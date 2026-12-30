@@ -20,5 +20,6 @@ Programming and electronics wire up a practical's hardware together: electronics
 | Autonomous | greenbot | the same drive, and a TalonFX standing in for an intake (clamped on, with a roller or nothing attached) | CAN 40, set by the student and labelled |
 | Distance and angle | greenbot | the same drive (its TalonFX encoders), and a NavX | NavX on I2C or the MXP port (`NAVX_CONNECTION`); gear ratio, wheel and track width in `constants.py`, measured on the robot |
 | Odometry | greenbot | the same as Distance and angle, and a marked start spot on the floor | the spot's x, y and heading in `constants.py` |
+| Path following | greenbot | the same, a lot of floor space, and a laptop with the PathPlanner app | greenbot's mass, gearing, wheels, track width and top speed in `deploy/pathplanner/settings.json`, measured on the robot |
 
 When a practical's `constants.py` changes, change this table to match.
