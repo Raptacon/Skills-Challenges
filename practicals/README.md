@@ -13,6 +13,9 @@ The Journeyman and Expert programming skills on the [skill tree](https://skills.
 | [Commands](commands/) | Commands v2 |
 | [Controls](controls/) | Controls mapping |
 | [Autonomous](autonomous/) | Autonomous routines |
+| [State machines](state_machines/) | State machines |
+| [Testing](testing/) | Testing |
+| [Diagnostics](diagnostics/) | Dashboards and diagnostics (reading a log: coming) |
 | [Distance and angle](distance_angle/) | Autonomous by distance and angle (Expert) |
 | [Odometry](odometry/) | Odometry (Expert) |
 | [Path following](paths/) | Path following (Expert) |

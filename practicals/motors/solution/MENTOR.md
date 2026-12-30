@@ -8,6 +8,7 @@ Sign `prog-motors` off when the student's `python -m robotpy test` passes, they 
 - A and B move the leader 5 turns and back, and it stops there without bouncing.
 - The follower turns the opposite way to the leader. If it fights the leader instead, the alignment is wrong. Stop the robot first!
 - Disabled, the motor is hard to turn by hand in brake and turns freely in coast.
+- Settings saved to a motor's flash stay there through a power cycle, so a setting the code forgot can still look right on this motor. Ask: what happens when someone swaps in a new motor? If it isn't in the code, the new motor won't get it. The simulator starts every motor fresh, so the tests catch a missing setting.
 
 ## Questions
 
