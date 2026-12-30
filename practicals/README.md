@@ -12,6 +12,7 @@ Each Journeyman programming skill on the [skill tree](https://skills.raptacon.co
 | [Motors](motors/) | Motor programming |
 | [Commands](commands/) | Commands v2 |
 | [Controls](controls/) | Controls mapping |
+| [Autonomous](autonomous/) | Autonomous routines |
 
 [LABBOT.md](LABBOT.md) lists what each practical needs on labbot.
 
