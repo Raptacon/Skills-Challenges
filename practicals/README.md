@@ -1,6 +1,6 @@
 # Practicals
 
-Each Journeyman programming skill on the [skill tree](https://skills.raptacon.com) passes on a practical. A mentor or programming lead signs it off when:
+The Journeyman and Expert programming skills on the [skill tree](https://skills.raptacon.com) pass on a practical. A programming mentor signs it off (a programming lead can too, at Journeyman) when:
 
 1. `python -m robotpy test` passes in your `challenge` folder,
 2. you show it working in the simulator, then on real hardware - labbot, or greenbot when it has to drive - and
@@ -13,6 +13,7 @@ Each Journeyman programming skill on the [skill tree](https://skills.raptacon.co
 | [Commands](commands/) | Commands v2 |
 | [Controls](controls/) | Controls mapping |
 | [Autonomous](autonomous/) | Autonomous routines |
+| [Distance and angle](distance_angle/) | Autonomous by distance and angle (Expert) |
 
 [LABBOT.md](LABBOT.md) lists what each practical needs on labbot.
 

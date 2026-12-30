@@ -18,5 +18,6 @@ Programming and electronics wire up a practical's hardware together: electronics
 | Commands | greenbot | the West Coast drive: four TalonFX motors | CAN 20 and 21 (left leader and follower), 30 and 31 (right), set by programming and labelled |
 | Controls | greenbot | the same drive, and two Xbox controllers | driver on Driver Station port 0, operator on port 1 |
 | Autonomous | greenbot | the same drive, and a TalonFX standing in for an intake (clamped on, with a roller or nothing attached) | CAN 40, set by the student and labelled |
+| Distance and angle | greenbot | the same drive (its TalonFX encoders), and a NavX | NavX on I2C or the MXP port (`NAVX_CONNECTION`); gear ratio, wheel and track width in `constants.py`, measured on the robot |
 
 When a practical's `constants.py` changes, change this table to match.
