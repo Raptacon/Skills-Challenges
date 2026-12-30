@@ -16,5 +16,6 @@ Programming and electronics wire up a practical's hardware together: electronics
 | Sensors | labbot | a REV Through Bore encoder on a 6 in wheel, turned by hand | A on DIO 1, B on DIO 2 |
 | Motors | labbot | two TalonFX motors (Kraken X60 or Falcon 500), mounted facing each other, nothing attached or a light load | CAN 10 (leader) and 11 (follower) on the roboRIO's CAN bus, set by the student (M.0) |
 | Commands | greenbot | the West Coast drive: four TalonFX motors | CAN 20 and 21 (left leader and follower), 30 and 31 (right), set by programming and labelled |
+| Controls | greenbot | the same drive, and two Xbox controllers | driver on Driver Station port 0, operator on port 1 |
 
 When a practical's `constants.py` changes, change this table to match.
