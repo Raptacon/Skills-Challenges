@@ -14,6 +14,7 @@ The Journeyman and Expert programming skills on the [skill tree](https://skills.
 | [Controls](controls/) | Controls mapping |
 | [Autonomous](autonomous/) | Autonomous routines |
 | [Distance and angle](distance_angle/) | Autonomous by distance and angle (Expert) |
+| [Odometry](odometry/) | Odometry (Expert) |
 
 [LABBOT.md](LABBOT.md) lists what each practical needs on labbot.
 
