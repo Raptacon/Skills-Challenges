@@ -165,3 +165,6 @@ networktables.json
 simgui-ds.json
 simgui-window.json
 simgui.json
+
+# CTRE Phoenix simulator state
+ctre_sim/
